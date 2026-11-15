@@ -20,6 +20,42 @@ const dateFmt = (d, opts) => d.toLocaleString("en-GB", { timeZone: "UTC", ...opt
 
 const state = { teams: new Map(), byName: new Map(), fixtures: [], report: null, meta: null, model: null, modelPromise: null };
 
+// ---------- motion (GSAP is optional polish: no CDN or reduced-motion preference = static page) ---------
+const gsap = window.gsap;
+const motion = Boolean(gsap) && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function reveal(targets, stagger = 0.06) {
+  if (!motion) return;
+  gsap.killTweensOf(targets); // a re-trigger mid-animation must start from the real resting state
+  gsap.set(targets, { clearProps: "all" });
+  gsap.from(targets, { y: 18, autoAlpha: 0, duration: 0.55, ease: "power3.out", stagger, clearProps: "all" });
+}
+
+/** Counts every [data-count] number inside root up from zero, keeping its format ("14,116", "52.5%"). */
+function countUp(root) {
+  if (!motion) return;
+  root.querySelectorAll("[data-count]").forEach((el) => {
+    const text = (el.dataset.count ||= el.textContent); // the final value, never a half-counted one
+    const m = text.match(/\d[\d,]*(\.\d+)?/);
+    if (!m) return;
+    const decimals = m[1] ? m[1].length - 1 : 0;
+    if (el._counter) gsap.killTweensOf(el._counter);
+    const counter = (el._counter = { v: 0 });
+    gsap.to(counter, {
+      v: parseFloat(m[0].replace(/,/g, "")), duration: 1.1, ease: "power2.out",
+      onUpdate: () => { el.textContent = text.replace(m[0], counter.v.toLocaleString("en", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })); },
+    });
+  });
+}
+
+function animateMatch(el) {
+  reveal([...el.querySelectorAll(".match-card, .two-col > *")], 0.08);
+  countUp(el);
+  if (motion) gsap.from(el.querySelectorAll(".tbar span"), { width: 0, duration: 0.8, ease: "power2.out", stagger: 0.015, delay: 0.25 });
+}
+
+const PANEL_ITEMS = ".match-card, .two-col > *, .fx:nth-child(-n+16), .rtable tbody tr, .chart-card, .step, .insight";
+
 // ---------- loading -----------------------------------------------------------------------------
 async function getJSON(name, attempts = 3) {
   for (let i = 1; ; i++) {
@@ -63,7 +99,7 @@ function matchCard(m, focusId = null) {
     return `<div class="side${focus ? " focus" : ""}">${crest(id, "lg")}<div class="tname">${esc(name)}</div>
       <div class="ttag">${tag}${focus ? " · YOUR TEAM" : ""}</div><div class="form">${formChips(state.teams.get(id))}</div></div>`;
   };
-  const nums = outcomes.map(([k, label, v]) => `<div class="pnum ${k}${k === best[0] ? " best" : ""}"><div class="pv">${pct(v)}</div><div class="pl">${esc(label)}</div></div>`).join("");
+  const nums = outcomes.map(([k, label, v]) => `<div class="pnum ${k}${k === best[0] ? " best" : ""}"><div class="pv" data-count>${pct(v)}</div><div class="pl">${esc(label)}</div></div>`).join("");
   const bar = outcomes.map(([k, , v]) => `<div class="seg ${k}" style="flex:${v.toFixed(4)}"></div>`).join("");
   return `<div class="match-card">
     <div class="mc-top"><span class="comp">${leagueLogo(m.competition)}${esc(m.competition)}</span><span>${when}</span></div>
@@ -118,6 +154,7 @@ function recentPanel(m) {
 
 function renderMatch(el, m, focusId = null) {
   el.innerHTML = matchCard(m, focusId) + `<div class="two-col">${taleOfTheTape(m, m.date ?? new Date())}${recentPanel(m)}</div>`;
+  animateMatch(el);
 }
 
 // ---------- team picker (league filter + team select) ------------------------------------------
@@ -196,10 +233,10 @@ function setupFixtures() {
     const btn = e.target.closest("button");
     if (!btn) return;
     btn.setAttribute("aria-pressed", String(btn.getAttribute("aria-pressed") !== "true"));
-    render();
+    render(true);
   });
-  days.addEventListener("input", render);
-  function render() {
+  days.addEventListener("input", () => render());
+  function render(animate = false) {
     const n = Number(days.value);
     daysOut.textContent = `${n} day${n === 1 ? "" : "s"}`;
     const chosen = new Set([...pills.querySelectorAll('[aria-pressed="true"]')].map((b) => b.dataset.comp));
@@ -219,6 +256,7 @@ function setupFixtures() {
         <div class="fx-team a">${crest(f.away_id, "sm")}<span class="n">${esc(f.away)}</span></div></div>`;
     }
     out.innerHTML = html + `<div class="count">${list.length} fixtures · kick-off times in UTC · <span style="color:${HOME}">home win</span> / draw / <span style="color:${AWAY}">away win</span></div>`;
+    if (animate) reveal(out.querySelectorAll(PANEL_ITEMS), 0.03);
   }
   render();
 }
@@ -328,7 +366,7 @@ function renderHow() {
     section("What the model learned") +
     `<div class="insights">${insights.map(([t, d]) => `<div class="insight"><b>${t}</b><span>${d}</span></div>`).join("")}</div>` +
     section("Built with") +
-    `<div class="badges">${["Python", "pandas", "NumPy", "scikit-learn", "XGBoost", "JavaScript", "Netlify", "ESPN API"].map((t) => `<span>${t}</span>`).join("")}</div>`;
+    `<div class="badges">${["Python", "pandas", "NumPy", "scikit-learn", "XGBoost", "JavaScript", "GSAP", "Netlify", "ESPN API"].map((t) => `<span>${t}</span>`).join("")}</div>`;
 }
 
 // ---------- header ----------------------------------------------------------------------------------
@@ -340,10 +378,12 @@ function renderHeader() {
   $("#league-row").innerHTML = Object.entries(LEAGUE_IDS).map(([n, id]) => `<span class="league"><img src="${LEAGUE_LOGO(id)}" alt="">${n}</span>`).join("");
   const asOf = new Date(M.data_as_of);
   $("#kpis").innerHTML = `
-    <div class="kpi"><div class="k-label">Matches analysed</div><div class="k-val">${M.matches.toLocaleString("en")}</div><div class="k-sub">6 competitions since 2019-20</div></div>
-    <div class="kpi"><div class="k-label">Test accuracy</div><div class="k-val">${pct(M.accuracy, 1)}</div><div class="k-sub up">▲ ${((M.accuracy - base.accuracy) * 100).toFixed(1)} pts vs home-win baseline</div></div>
-    <div class="kpi"><div class="k-label">Features per match</div><div class="k-val">${M.features}</div><div class="k-sub">form, shots, possession, Elo</div></div>
+    <div class="kpi"><div class="k-label">Matches analysed</div><div class="k-val" data-count>${M.matches.toLocaleString("en")}</div><div class="k-sub">6 competitions since 2019-20</div></div>
+    <div class="kpi"><div class="k-label">Test accuracy</div><div class="k-val" data-count>${pct(M.accuracy, 1)}</div><div class="k-sub up">▲ ${((M.accuracy - base.accuracy) * 100).toFixed(1)} pts vs home-win baseline</div></div>
+    <div class="kpi"><div class="k-label">Features per match</div><div class="k-val" data-count>${M.features}</div><div class="k-sub">form, shots, possession, Elo</div></div>
     <div class="kpi"><div class="k-label">Results up to</div><div class="k-val">${dateFmt(asOf, { day: "2-digit", month: "short" })}</div><div class="k-sub">${upcoming().length.toLocaleString("en")} upcoming fixtures</div></div>`;
+  reveal($("#kpis").children, 0.07);
+  countUp($("#kpis"));
   const ageDays = (Date.now() - asOf.getTime()) / 86400000;
   if (ageDays > 10) {
     const s = $("#stale");
@@ -364,7 +404,7 @@ function setupTabs(onShow) {
       document.getElementById(t.dataset.tab).hidden = !on;
     });
     if (push) history.replaceState(null, "", `#${name}`);
-    onShow(name);
+    onShow(name, push);
   };
   tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.tab, true)));
   $(".tabs").addEventListener("keydown", (e) => {
@@ -398,7 +438,14 @@ async function boot() {
   renderHow();
   const renderH2H = setupH2H();
   let h2hShown = false;
-  setupTabs((name) => { if (name === "h2h" && !h2hShown) { h2hShown = true; renderH2H(); } });
+  setupTabs((name, byUser) => {
+    if (name === "h2h" && !h2hShown) { h2hShown = true; renderH2H(); return; } // renderMatch animates it
+    if (byUser) {
+      const panel = document.getElementById(name);
+      reveal(panel.querySelectorAll(PANEL_ITEMS), 0.04);
+      countUp(panel);
+    }
+  });
   // fetch the model in the background so head to head is instant when opened
   (window.requestIdleCallback ?? ((cb) => setTimeout(cb, 1500)))(() => loadModel());
 }

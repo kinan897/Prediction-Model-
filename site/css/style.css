@@ -346,3 +346,14 @@ svg.cal text { fill: var(--muted); font-size: 11px; font-family: 'Inter', sans-s
   .picker { grid-template-columns: 1fr; }
   .hbar { grid-template-columns: minmax(0, 8.5rem) 1fr 2.8rem; }
 }
+
+/* ---------- motion ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+.hero > * { animation: rise .6s cubic-bezier(.2, .8, .2, 1) both; }
+.hero > :nth-child(2) { animation-delay: .06s; }
+.hero > :nth-child(3) { animation-delay: .12s; }
+.hero > :nth-child(4) { animation-delay: .18s; }
+.hero > :nth-child(5) { animation-delay: .24s; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

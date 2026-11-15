@@ -109,7 +109,7 @@ pre-built files.
 - **Streamlit dashboard (local):** `streamlit run app.py`
 
 ## Tech stack
-Python · pandas · NumPy · scikit-learn · XGBoost · JavaScript · HTML/CSS · Netlify
+Python · pandas · NumPy · scikit-learn · XGBoost · JavaScript · HTML/CSS · GSAP · Netlify
 
 ## Project structure
 | File | Purpose |
