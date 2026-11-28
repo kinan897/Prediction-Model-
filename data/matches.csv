@@ -14279,29 +14279,29 @@ event_id,date,competition,league_code,season,stage,status,completed,neutral,home
 401915298,2026-11-24 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Real Madrid,86,5.0,61.5,24.0,9.0,4.0,6.0,PSV Eindhoven,148,1.0,38.5,10.0,1.0,1.0,11.0
 401915299,2026-11-24 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,RB Leipzig,11420,3.0,58.6,16.0,7.0,10.0,12.0,Lens,175,1.0,41.4,11.0,3.0,4.0,13.0
 401915379,2026-11-24 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Manchester City,382,2.0,62.7,18.0,7.0,9.0,9.0,Napoli,114,2.0,37.3,9.0,3.0,3.0,9.0
-401915293,2026-11-25 17:45:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Slavia Prague,494,,0.0,0.0,0.0,0.0,0.0,Villarreal,102,,0.0,0.0,0.0,0.0,0.0
-401915378,2026-11-25 17:45:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Sabah FK,21922,,0.0,0.0,0.0,0.0,0.0,Barcelona,83,,0.0,0.0,0.0,0.0,0.0
-401915291,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Atlético Madrid,1068,,,,,,,Viking FK,510,,,,,,
-401915292,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Club Brugge,570,,,,,,,Liverpool,364,,,,,,
-401915373,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Sporting CP,2250,,,,,,,Manchester United,360,,,,,,
-401915374,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Paris Saint-Germain,160,,,,,,,AS Roma,104,,,,,,
-401915375,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Shakhtar Donetsk,493,,,,,,,Fenerbahce,436,,,,,,
-401915376,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Internazionale,110,,,,,,,VfB Stuttgart,134,,,,,,
-401915377,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_SCHEDULED,False,False,Lille,166,,,,,,,Bayern Munich,132,,,,,,
-401884720,2026-11-27 19:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,Werder Bremen,137,,,,,,,Borussia Mönchengladbach,268,,,,,,
-401875004,2026-11-27 19:45:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Venezia,17530,,,,,,,Bologna,107,,,,,,
-401876392,2026-11-27 19:45:00+00:00,Ligue 1,fra.1,2026,2026-27-ligue-1,STATUS_SCHEDULED,False,False,Brest,6997,,,,,,,Paris FC,6851,,,,,,
-401879225,2026-11-27 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Nottingham Forest,393,,,,,,,Chelsea,363,,,,,,
-401882791,2026-11-27 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Levante,1538,,,,,,,Racing Santander,87,,,,,,
-401882796,2026-11-28 13:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Real Betis,244,,,,,,,Rayo Vallecano,101,,,,,,
-401875081,2026-11-28 14:00:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Frosinone,4057,,,,,,,Parma,115,,,,,,
-401884719,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,SC Paderborn 07,3307,,,,,,,Schalke 04,133,,,,,,
-401884721,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,FC Cologne,122,,,,,,,SV Elversberg,10388,,,,,,
-401884722,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,Hamburg SV,127,,,,,,,Bayern Munich,132,,,,,,
-401884723,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,Mainz,2950,,,,,,,1. FC Union Berlin,598,,,,,,
-401879226,2026-11-28 15:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Manchester United,360,,,,,,,Brentford,337,,,,,,
-401879227,2026-11-28 15:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Leeds United,357,,,,,,,Coventry City,388,,,,,,
-401882790,2026-11-28 15:15:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Málaga,99,,,,,,,Athletic Club,93,,,,,,
+401915293,2026-11-25 17:45:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Slavia Prague,494,0.0,51.9,13.0,1.0,13.0,12.0,Villarreal,102,1.0,48.1,7.0,5.0,0.0,15.0
+401915378,2026-11-25 17:45:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Sabah FK,21922,1.0,28.6,8.0,3.0,4.0,9.0,Barcelona,83,4.0,71.4,25.0,14.0,6.0,8.0
+401915291,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Atlético Madrid,1068,2.0,48.4,20.0,9.0,6.0,7.0,Viking FK,510,0.0,51.6,9.0,1.0,1.0,9.0
+401915292,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Club Brugge,570,0.0,53.5,17.0,5.0,8.0,9.0,Liverpool,364,3.0,46.5,13.0,4.0,4.0,13.0
+401915373,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Sporting CP,2250,2.0,50.8,11.0,4.0,3.0,18.0,Manchester United,360,2.0,49.2,7.0,2.0,2.0,13.0
+401915374,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Paris Saint-Germain,160,2.0,66.0,15.0,4.0,3.0,5.0,AS Roma,104,2.0,34.0,13.0,4.0,4.0,18.0
+401915375,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Shakhtar Donetsk,493,0.0,54.2,8.0,2.0,3.0,12.0,Fenerbahce,436,1.0,45.8,13.0,5.0,5.0,14.0
+401915376,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Internazionale,110,2.0,50.8,20.0,5.0,11.0,9.0,VfB Stuttgart,134,0.0,49.2,13.0,2.0,6.0,10.0
+401915377,2026-11-25 20:00:00+00:00,Champions League,uefa.champions,2026,league-phase,STATUS_FULL_TIME,True,False,Lille,166,2.0,35.2,15.0,3.0,3.0,2.0,Bayern Munich,132,1.0,64.8,12.0,7.0,4.0,11.0
+401884720,2026-11-27 19:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_FULL_TIME,True,False,Werder Bremen,137,3.0,59.1,20.0,8.0,7.0,10.0,Borussia Mönchengladbach,268,3.0,40.9,20.0,6.0,4.0,11.0
+401875004,2026-11-27 19:45:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_FULL_TIME,True,False,Venezia,17530,0.0,49.9,14.0,5.0,3.0,11.0,Bologna,107,0.0,50.1,13.0,6.0,6.0,11.0
+401876392,2026-11-27 19:45:00+00:00,Ligue 1,fra.1,2026,2026-27-ligue-1,STATUS_FULL_TIME,True,False,Brest,6997,1.0,33.4,17.0,3.0,3.0,9.0,Paris FC,6851,0.0,66.6,18.0,8.0,5.0,14.0
+401879225,2026-11-27 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Nottingham Forest,393,3.0,35.2,10.0,7.0,1.0,15.0,Chelsea,363,2.0,64.8,9.0,3.0,2.0,11.0
+401882791,2026-11-27 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_FULL_TIME,True,False,Levante,1538,1.0,56.2,23.0,3.0,9.0,16.0,Racing Santander,87,3.0,43.8,15.0,8.0,5.0,11.0
+401882796,2026-11-28 13:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_FULL_TIME,True,False,Real Betis,244,0.0,54.6,14.0,5.0,9.0,10.0,Rayo Vallecano,101,1.0,45.4,12.0,3.0,2.0,14.0
+401875081,2026-11-28 14:00:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_HALFTIME,False,False,Frosinone,4057,,53.8,10.0,3.0,4.0,9.0,Parma,115,,46.2,7.0,1.0,4.0,4.0
+401884719,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_FIRST_HALF,False,False,SC Paderborn 07,3307,,53.3,2.0,1.0,0.0,4.0,Schalke 04,133,,46.7,2.0,1.0,0.0,2.0
+401884721,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_IN_PROGRESS,False,False,FC Cologne,122,,59.3,7.0,2.0,2.0,1.0,SV Elversberg,10388,,40.7,4.0,1.0,2.0,3.0
+401884722,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_FIRST_HALF,False,False,Hamburg SV,127,,21.0,0.0,0.0,0.0,1.0,Bayern Munich,132,,79.0,7.0,0.0,3.0,1.0
+401884723,2026-11-28 14:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_FIRST_HALF,False,False,Mainz,2950,,52.3,3.0,0.0,2.0,1.0,1. FC Union Berlin,598,,47.7,2.0,1.0,0.0,2.0
+401879226,2026-11-28 15:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Manchester United,360,,0.0,0.0,0.0,0.0,0.0,Brentford,337,,0.0,0.0,0.0,0.0,0.0
+401879227,2026-11-28 15:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Leeds United,357,,0.0,0.0,0.0,0.0,0.0,Coventry City,388,,0.0,0.0,0.0,0.0,0.0
+401882790,2026-11-28 15:15:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Málaga,99,,0.0,0.0,0.0,0.0,0.0,Athletic Club,93,,0.0,0.0,0.0,0.0,0.0
 401876394,2026-11-28 16:15:00+00:00,Ligue 1,fra.1,2026,2026-27-ligue-1,STATUS_SCHEDULED,False,False,Angers,7868,,,,,,,Lens,175,,,,,,
 401874826,2026-11-28 17:00:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Torino,239,,,,,,,Lazio,112,,,,,,
 401878752,2026-11-28 17:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Ipswich Town,373,,,,,,,Aston Villa,362,,,,,,
