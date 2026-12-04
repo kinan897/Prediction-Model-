@@ -14337,17 +14337,17 @@ event_id,date,competition,league_code,season,stage,status,completed,neutral,home
 401875019,2026-11-30 19:45:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_FULL_TIME,True,False,Cagliari,2925,0.0,52.3,13.0,3.0,2.0,9.0,AC Milan,103,1.0,47.7,14.0,4.0,7.0,11.0
 401882792,2026-11-30 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_FULL_TIME,True,False,Espanyol,88,0.0,70.1,12.0,3.0,4.0,12.0,Getafe,2922,0.0,29.9,11.0,3.0,3.0,20.0
 401879221,2026-12-01 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Coventry City,388,2.0,46.2,21.0,8.0,4.0,8.0,Ipswich Town,373,0.0,53.8,13.0,2.0,7.0,13.0
-401882698,2026-12-02 18:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Real Sociedad,89,,,,,,,Real Madrid,86,,,,,,
-401879218,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Manchester City,382,,,,,,,Leeds United,357,,,,,,
-401879219,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Liverpool,364,,,,,,,Sunderland,366,,,,,,
-401879220,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Hull City,306,,,,,,,Nottingham Forest,393,,,,,,
-401879222,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Chelsea,363,,,,,,,Crystal Palace,384,,,,,,
-401878750,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Brentford,337,,,,,,,Arsenal,359,,,,,,
-401878751,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Aston Villa,362,,,,,,,Everton,368,,,,,,
-401879217,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Newcastle United,361,,,,,,,Manchester United,360,,,,,,
-401879223,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,AFC Bournemouth,349,,,,,,,Brighton & Hove Albion,331,,,,,,
-401882700,2026-12-02 20:30:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Barcelona,83,,,,,,,Atlético Madrid,1068,,,,,,
-401878749,2026-12-03 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Tottenham Hotspur,367,,,,,,,Fulham,370,,,,,,
+401882698,2026-12-02 18:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_FULL_TIME,True,False,Real Sociedad,89,0.0,43.7,8.0,3.0,4.0,10.0,Real Madrid,86,4.0,56.3,16.0,9.0,12.0,9.0
+401879218,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Manchester City,382,2.0,51.3,11.0,3.0,5.0,9.0,Leeds United,357,0.0,48.7,9.0,1.0,5.0,13.0
+401879219,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Liverpool,364,2.0,69.3,27.0,7.0,10.0,6.0,Sunderland,366,1.0,30.7,10.0,2.0,2.0,8.0
+401879220,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Hull City,306,1.0,37.2,17.0,6.0,8.0,11.0,Nottingham Forest,393,1.0,62.8,12.0,4.0,2.0,13.0
+401879222,2026-12-02 19:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Chelsea,363,2.0,73.2,24.0,10.0,12.0,4.0,Crystal Palace,384,1.0,26.8,9.0,2.0,1.0,12.0
+401878750,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Brentford,337,1.0,50.0,13.0,4.0,3.0,8.0,Arsenal,359,1.0,50.0,17.0,6.0,3.0,11.0
+401878751,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Aston Villa,362,2.0,56.4,14.0,4.0,9.0,9.0,Everton,368,1.0,43.6,14.0,3.0,6.0,9.0
+401879217,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Newcastle United,361,2.0,40.1,12.0,5.0,4.0,15.0,Manchester United,360,1.0,59.9,13.0,3.0,3.0,11.0
+401879223,2026-12-02 20:15:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,AFC Bournemouth,349,0.0,46.1,13.0,4.0,1.0,13.0,Brighton & Hove Albion,331,0.0,53.9,15.0,3.0,7.0,19.0
+401882700,2026-12-02 20:30:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_FULL_TIME,True,False,Barcelona,83,2.0,56.9,13.0,7.0,5.0,10.0,Atlético Madrid,1068,1.0,43.1,10.0,5.0,7.0,11.0
+401878749,2026-12-03 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_FULL_TIME,True,False,Tottenham Hotspur,367,1.0,56.6,12.0,1.0,5.0,15.0,Fulham,370,1.0,43.4,9.0,4.0,1.0,8.0
 401884718,2026-12-04 19:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,Bayern Munich,132,,,,,,,SC Paderborn 07,3307,,,,,,
 401874984,2026-12-04 19:45:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Bologna,107,,,,,,,AS Roma,104,,,,,,
 401876378,2026-12-04 19:45:00+00:00,Ligue 1,fra.1,2026,2026-27-ligue-1,STATUS_SCHEDULED,False,False,Toulouse,179,,,,,,,Paris Saint-Germain,160,,,,,,
@@ -14495,10 +14495,10 @@ event_id,date,competition,league_code,season,stage,status,completed,neutral,home
 401879204,2026-12-20 16:30:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Arsenal,359,,,,,,,Manchester United,360,,,,,,
 401884694,2026-12-20 16:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,1. FC Union Berlin,598,,,,,,,TSG Hoffenheim,7911,,,,,,
 401875045,2026-12-20 17:00:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Genoa,3263,,,,,,,Udinese,118,,,,,,
+401882761,2026-12-20 17:30:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Getafe,2922,,,,,,,Levante,1538,,,,,,
 401882766,2026-12-20 17:30:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Alavés,96,,,,,,,Elche,3751,,,,,,
 401884693,2026-12-20 18:30:00+00:00,Bundesliga,ger.1,2026,2026-27-german-bundesliga,STATUS_SCHEDULED,False,False,Schalke 04,133,,,,,,,Borussia Mönchengladbach,268,,,,,,
 401874777,2026-12-20 19:45:00+00:00,Serie A,ita.1,2026,2026-27-italian-serie-a,STATUS_SCHEDULED,False,False,Atalanta,105,,,,,,,Napoli,114,,,,,,
-401882761,2026-12-20 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Getafe,2922,,,,,,,Levante,1538,,,,,,
 401882763,2026-12-20 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Deportivo,90,,,,,,,Real Madrid,86,,,,,,
 401879202,2026-12-21 20:00:00+00:00,Premier League,eng.1,2026,2026-27-english-premier-league,STATUS_SCHEDULED,False,False,Chelsea,363,,,,,,,Aston Villa,362,,,,,,
 401882765,2026-12-21 20:00:00+00:00,La Liga,esp.1,2026,2026-27-laliga,STATUS_SCHEDULED,False,False,Athletic Club,93,,,,,,,Real Betis,244,,,,,,
